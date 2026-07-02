@@ -1,0 +1,3 @@
+-- MLSForums Topic Generator v3.7 Media Intelligence
+-- No required schema changes if v3.6 has already been installed.
+-- The application auto-adds any missing settings columns at runtime.

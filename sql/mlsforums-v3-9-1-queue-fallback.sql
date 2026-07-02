@@ -1,0 +1,3 @@
+-- MLSForums Topic Generator v4.0
+-- No required SQL migration.
+-- The app auto-adds v4.0 content mix settings on load.

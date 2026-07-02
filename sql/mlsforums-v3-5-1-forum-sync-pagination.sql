@@ -1,0 +1,3 @@
+-- MLSForums Topic Generator V3.5.1 Forum Sync Pagination Fix
+-- No schema changes required.
+-- Code update only: app/InvisionApi.php now paginates and flattens forum sync results.

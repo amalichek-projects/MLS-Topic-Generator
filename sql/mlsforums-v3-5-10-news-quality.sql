@@ -1,0 +1,3 @@
+-- MLSForums Topic Generator v3.5.12 News Quality
+-- No schema changes required if v3.5.9 SQL has already been applied.
+-- Source/publisher data continues to be stored internally in news_topic_sources.

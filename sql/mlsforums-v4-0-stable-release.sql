@@ -1,0 +1,3 @@
+-- MLSForums Topic Generator v4.0 Stable Release
+-- No required schema changes from v3.9.1.
+-- The app auto-adds the weighted content mix and story fingerprint columns on load.
