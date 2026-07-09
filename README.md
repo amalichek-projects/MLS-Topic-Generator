@@ -1,4 +1,4 @@
-# MLSForums Topic Generator v4.1.0
+# MLSForums Topic Generator v4.1.7
 
 See `MLSFORUMS-V4-0-1-NO-CANDIDATE-STATUS.md` for the latest cron status clarification patch.
 
@@ -7,6 +7,12 @@ See `MLSFORUMS-V4-0-1-NO-CANDIDATE-STATUS.md` for the latest cron status clarifi
 External MLSForums topic generator for Invision Community 4 with OpenAI generation, forum intelligence, author personas, optional follow-up replies, temporal awareness, sports reality validation, and TheSportsDB context injection.
 
 ## Latest Version
+
+**v4.1.7 - Maintenance Build**
+
+- Built from the latest GitHub files.
+- Bumps the visible app version to `4.1.7`.
+- No required SQL migration.
 
 **v4.1.0 - No-Candidate Cron Status Fix**
 
