@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 session_start();
 define('MLS_APP_NAME', 'MLSForums Topic Generator');
-define('MLS_APP_VERSION', '4.1.0');
+define('MLS_APP_VERSION', '4.1.7');
 define('MLS_DB_VERSION', '3.5');
 $config = require __DIR__ . '/config.php';
 
