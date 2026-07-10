@@ -1,4 +1,4 @@
-# MLSForums Topic Generator v4.1.7
+# MLSForums Topic Generator v4.1.8
 
 See `MLSFORUMS-V4-0-1-NO-CANDIDATE-STATUS.md` for the latest cron status clarification patch.
 
@@ -8,11 +8,14 @@ External MLSForums topic generator for Invision Community 4 with OpenAI generati
 
 ## Latest Version
 
-**v4.1.7 - Maintenance Build**
+**v4.1.8 - Strict Media Validation**
 
-- Built from the latest GitHub files.
-- Bumps the visible app version to `4.1.7`.
-- No required SQL migration.
+- Rejects DuckDuckGo, favicon, logo, branding, placeholder, ad, and sponsor images.
+- Requires stronger article/source confidence before embedding images.
+- Validates YouTube embeds against meaningful story-title entities.
+- Rejects unrelated cricket, advertising, finance, and casino video contexts.
+- Falls back to no media when confidence is insufficient.
+- No SQL migration required.
 
 **v4.1.0 - No-Candidate Cron Status Fix**
 
